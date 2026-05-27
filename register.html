@@ -3,16 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>Register - Student Management System</title>
 </head>
 <body>
+    <video autoplay muted loop id="bg-video">
+    <source src="videos/bg.mp4" type="video/mp4">
+    </video> 
     <nav>    
         <a href="index.html">Home</a>
         <a href="login.html">Login</a>
         <a href="register.html">Register</a>        
     </nav>
-    <h2>Register</h2>
-    <form action="login.html">
+    <form id="register-form" action="login.html">
+        <h2>Register</h2>
         <label for="name">Name:</label>
         <input type="text" id="name" name="name" required>
         <br><br>
@@ -23,6 +27,7 @@
         <input type="text" id="cgpa" name="cgpa" required>
         <br><br>
         <label for="branch">Branch:</label> 
+        <br>
         <select id="branch" name="branch" required>
             <option value="">Select Branch</option>
             <option value="cse">CSE</option>
@@ -41,9 +46,9 @@
         <label for="confirm_password">Confirm Password:</label>
         <input type="password" id="confirm_password" name="confirm_password" required>
         <br><br>
-        <input type="submit" value="Register">
+        <input type="submit" id="register" value="Register">
+        <p id="reg-para">Already have an account? <a href="login.html">Login here</a>.</p>
     </form>
     <hr>
-    <p>Already have an account? <a href="login.html">Login here</a>.</p>
 </body>
 </html>
